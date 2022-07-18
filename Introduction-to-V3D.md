@@ -4,17 +4,17 @@ This renderer is a part of another unannounced project.
 
 
 
-Following is the architecture of V3D
+## Following is the architecture of V3D
 
 
 
-**Core contains all the containers/data structures, serializer, and memory allocators**
+### Core contains all the containers/data structures, serializer, and memory allocators
 * MultiBuffer
 * StructDescriptor (Serializer)
 * Dictionary
 * MemoryAllocator
 
-**Primitive Objects contain all the indivisible objects in V3D, meaning you can create your own rendering system (rendering pipelines) with these primitives.**
+### Primitive Objects contain all the indivisible objects in V3D, meaning you can create your own rendering system (rendering pipelines) with these primitives
 
 * TextMesh
 * Mesh
@@ -23,7 +23,7 @@ Following is the architecture of V3D
 * Shader
 * Mesh3D
 
-**High-Level Objects contains all the in-built high-level objects which define the built-in rendering system and pipelines**
+### High-Level Objects contains all the in-built high-level objects which define the built-in rendering system and pipelines
 
 * RenderObject
 * RenderQueue
