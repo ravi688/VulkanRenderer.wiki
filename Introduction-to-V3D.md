@@ -1,5 +1,3 @@
-# Introduction to Vulkan 3D Renderer
-
 Vulkan 3D Renderer or V3D Renderer is a 3D Rendere built on Vulkan API.
 
 This renderer is a part of another unannounced project.
