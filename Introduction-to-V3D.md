@@ -8,13 +8,15 @@ This renderer is a part of another unannounced project.
 
 
 
-### Core contains all the containers/data structures, serializer, and memory allocators
+### Core 
+Core contains all the containers/data structures, serializers, and memory allocators.
 * MultiBuffer
 * StructDescriptor (Serializer)
 * Dictionary
 * MemoryAllocator
 
-### Primitive Objects contain all the indivisible objects in V3D, meaning you can create your own rendering system (rendering pipelines) with these primitives
+### Primitive Objects 
+Primitive Objects contain all the indivisible objects in V3D, meaning you can create your own rendering system (rendering pipelines) with these primitives.
 
 * TextMesh
 * Mesh
@@ -23,7 +25,8 @@ This renderer is a part of another unannounced project.
 * Shader
 * Mesh3D
 
-### High-Level Objects contains all the in-built high-level objects which define the built-in rendering system and pipelines
+### High-Level Objects 
+High-Level Objects contains all the in-built high-level objects which define the built-in rendering system and pipelines.
 
 * RenderObject
 * RenderQueue
