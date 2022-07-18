@@ -1,5 +1,3 @@
-# Building V3D
-
 ### Requirements for building
 
 1. **[Msys2](https://www.msys2.org/)**
